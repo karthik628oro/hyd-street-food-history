@@ -1,0 +1,6 @@
+{
+  "name": "Dastarkhwan of the Deccan",
+  "description": "A warm culinary editorial archive exploring Hyderabad street food history, walking trails, spices, and interactive recommendations — equally credited to CMR School, Kundapally and Oro. Powered by Oroindia.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

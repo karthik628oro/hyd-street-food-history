@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spices &amp; Craft — Dastarkhwan of the Deccan</title>
+  <meta name="description" content="Explore Hyderabad's signature Deccani spices, interactive potli masala pairing desk, and traditional cooking techniques. Joint project of CMR School, Kundapally and Oro. Powered by Oroindia.com." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="spices">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__fill" id="readingProgress"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-mark" href="index.html">Dastarkhwan of the Deccan</a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="site-nav__link" href="index.html">Home</a>
+        <a class="site-nav__link" href="trails.html">Trails</a>
+        <a class="site-nav__link" href="spices.html" aria-current="page">Spices</a>
+        <a class="site-nav__link" href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--ghost btn--small btn--saved-desktop" data-open-saved aria-label="Open saved tasting list">
+          Saved List <span class="btn-count" data-saved-count>(0)</span>
+        </button>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <ul class="mobile-nav__list">
+        <li><a class="mobile-nav__link" href="index.html">Home</a></li>
+        <li><a class="mobile-nav__link" href="trails.html">Trails</a></li>
+        <li><a class="mobile-nav__link" href="spices.html" aria-current="page">Spices</a></li>
+        <li><a class="mobile-nav__link" href="about.html">About</a></li>
+      </ul>
+      <button type="button" class="btn btn--primary btn--small" data-open-saved>
+        Saved List <span class="btn-count" data-saved-count>(0)</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--tight" style="border-bottom: 1px solid var(--rule); background: var(--paper-soft);">
+      <div class="container">
+        <div class="spice-hero-grid">
+          <div>
+            <p class="eyebrow-line">
+              <span>Pantry Archive</span>
+              <span class="sep">·</span>
+              <span>Specimens 01 – 08</span>
+              <span class="sep">·</span>
+              <span>Deccan Trade</span>
+            </p>
+            <h1 class="display-title">The quiet geometry of a Hyderabadi masaldan</h1>
+            <p class="section-lead" style="margin-bottom: 1.5rem;">
+              What separates a Deccani kitchen from every other regional table is rarely raw chilli heat—it is the layered perfume of wild lichen, royal caraway, sour tamarind, toasted nuts, and rose petals sealed beneath wheat dough.
+            </p>
+            <a class="btn btn--primary" href="#potli-desk">Mix a Potli Masala</a>
+          </div>
+
+          <figure style="margin: 0;">
+            <div class="photo-frame photo-frame--4x3">
+              <img
+                src="src/assets/images/spices_deccan_ledger_1798613508805.jpg"
+                alt="Overhead photograph of whole Hyderabadi spices including saffron, green cardamom, shahi jeera, dagad phool stone flower, star anise, red chillies, cinnamon, and black pepper in brass bowls"
+                referrerpolicy="no-referrer"
+              />
+              <div class="photo-fallback" aria-hidden="true">
+                <span>Deccani Spice Ledger</span>
+                <small>Whole spices in aged brass katoris on warm sandstone</small>
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              Archival plate: saffron, green cardamom, shahi jeera, black stone flower (dagad phool), star anise, Guntur chillies, cinnamon bark, and Tellicherry pepper.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8-Plate Specimen Ledger -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow-line">
+              <span>Specimen Ledger</span>
+              <span class="sep">·</span>
+              <span>Select up to 4 to inspect together</span>
+            </p>
+            <h2 class="section-title">Eight Essential Aromatics</h2>
+            <p class="section-lead">
+              Click any spice card to add it to the Potli Masala desk below, or filter by its culinary role in Hyderabad’s street kitchens.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-toolbar" role="region" aria-label="Filter spices by role">
+          <div class="filter-group" role="group" aria-label="Spice role filters">
+            <button type="button" class="filter-btn" data-spice-filter="all" aria-pressed="true">All Aromatics</button>
+            <button type="button" class="filter-btn" data-spice-filter="fragrant" aria-pressed="false">Floral &amp; Sweet</button>
+            <button type="button" class="filter-btn" data-spice-filter="earthy" aria-pressed="false">Earthy &amp; Smoky</button>
+            <button type="button" class="filter-btn" data-spice-filter="heat" aria-pressed="false">Warmth &amp; Heat</button>
+          </div>
+          <span style="font-family: sans-serif; font-size: 0.84rem; color: var(--ink-quiet);" id="spiceSelectionHint">0 of 4 spices selected for your potli</span>
+        </div>
+
+        <div class="spice-specimen-grid" id="spiceGrid" aria-live="polite">
+          <!-- Populated cleanly by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Potli Masala Pairing Desk -->
+    <section class="section section--night" id="potli-desk">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow-line">
+              <span>Interactive Desk</span>
+              <span class="sep">·</span>
+              <span>Muslin Pouch Blend</span>
+            </p>
+            <h2 class="section-title" style="color: var(--night-ink);">The Potli Masala Pairing Desk</h2>
+            <p class="section-lead">
+              Traditional cooks tie whole spices inside a clean muslin square (potli) so delicate aromatics steep slowly into broths and biryanis. Pick spices above—or click a classic preset below—to study the balance.
+            </p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <button type="button" class="btn btn--light btn--small" data-potli-preset="biryani">Biryani Blend</button>
+            <button type="button" class="btn btn--small" style="background: var(--night-surface); color: var(--night-ink); border-color: var(--night-rule);" data-potli-preset="haleem">Haleem Blend</button>
+            <button type="button" class="btn btn--small" style="background: var(--night-surface); color: var(--night-ink); border-color: var(--night-rule);" data-potli-preset="chai">Irani Chai Potli</button>
+          </div>
+        </div>
+
+        <div class="potli-desk">
+          <div>
+            <h3 class="potli-desk__heading">Inside your muslin potli</h3>
+            <p style="margin: 0; font-family: sans-serif; font-size: 0.88rem; color: var(--night-muted);" id="potliPrompt">
+              Select up to four spices from the ledger above, or try one of the three heritage presets.
+            </p>
+            <div class="potli-selected-list" id="potliTokens"></div>
+            <div style="display: flex; gap: 0.75rem; align-items: center;">
+              <button type="button" class="btn btn--light btn--small" id="potliClearBtn">Clear Potli</button>
+              <button type="button" class="text-link" data-open-chat="What is dagad phool and how is it used in Hyderabad?">Ask Guide about stone flower &rarr;</button>
+            </div>
+          </div>
+
+          <div class="potli-output" id="potliOutput">
+            <div class="potli-bar-row">
+              <span>Aroma</span>
+              <div class="potli-bar-track"><div class="potli-bar-fill" id="barAroma" style="width: 0%;"></div></div>
+              <span class="tabular" id="valAroma">0%</span>
+            </div>
+            <div class="potli-bar-row">
+              <span>Earthiness</span>
+              <div class="potli-bar-track"><div class="potli-bar-fill" id="barEarth" style="width: 0%; background: #a88f6d;"></div></div>
+              <span class="tabular" id="valEarth">0%</span>
+            </div>
+            <div class="potli-bar-row">
+              <span>Heat</span>
+              <div class="potli-bar-track"><div class="potli-bar-fill" id="barHeat" style="width: 0%; background: #c55a66;"></div></div>
+              <span class="tabular" id="valHeat">0%</span>
+            </div>
+
+            <div class="potli-matches">
+              <p class="potli-matches__title">Signature dishes carrying this balance</p>
+              <ul class="potli-matches__items" id="potliMatches">
+                <li>Choose spices above to reveal traditional dish pairings.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Culinary Techniques Glossary -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow-line">
+              <span>Craft &amp; Fire</span>
+              <span class="sep">·</span>
+              <span>Six Methods</span>
+            </p>
+            <h2 class="section-title">Vocabulary of the Hyderabadi Kitchen</h2>
+            <p class="section-lead">
+              Understanding these six verbs reveals why street food cooked along a pavement stall often carries the complexity of a slow banquet.
+            </p>
+          </div>
+        </div>
+
+        <div class="technique-table-wrap">
+          <table class="technique-table">
+            <thead>
+              <tr>
+                <th scope="col">Method</th>
+                <th scope="col">How It Works</th>
+                <th scope="col">Where You Taste It</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="technique-term">Dum</td>
+                <td class="technique-desc">Sealing a heavy vessel with wheat dough (parda) and glowing coals placed both beneath and on top of the lid so ingredients gently steam inside their own saffron-scented vapour.</td>
+                <td class="technique-dish">Kachchi Biryani, Irani Chai</td>
+              </tr>
+              <tr>
+                <td class="technique-term">Baghaar</td>
+                <td class="technique-desc">Tempering roasted sesame, peanut, coconut, and fenugreek with hot oil, curry leaves, and whole dried chillies to create a deep, nutty, gently sour gravy base.</td>
+                <td class="technique-dish">Mirchi ka Salan, Baghara Baingan</td>
+              </tr>
+              <tr>
+                <td class="technique-term">Ghotna</td>
+                <td class="technique-desc">Hours of rhythmic pounding with heavy wooden mallets inside brick-kiln cauldrons (bhattis) until cracked wheat, lentils, and spiced meat turn silk-smooth and elastic.</td>
+                <td class="technique-dish">Hyderabadi Haleem</td>
+              </tr>
+              <tr>
+                <td class="technique-term">Dhungar</td>
+                <td class="technique-desc">Quick smoke infusion achieved by placing a red-hot ember inside a tiny metal cup over marinated dish, dousing it with ghee or clove, and trapping the aroma for a few minutes.</td>
+                <td class="technique-dish">Pathar ka Gosht, Shikampuri</td>
+              </tr>
+              <tr>
+                <td class="technique-term">Pathar Roasting</td>
+                <td class="technique-desc">Cooking thin flattened meat strips over a thick two-inch slab of heated black Deccan granite stone, lending mineral warmth and tender searing without open flare-ups.</td>
+                <td class="technique-dish">Pathar ka Gosht</td>
+              </tr>
+              <tr>
+                <td class="technique-term">Birista</td>
+                <td class="technique-desc">Slowly frying wafer-thin sliced onions in neutral oil or ghee until crisp amber-mahogany—used both to sweeten marinades and crown finished rice and stews.</td>
+                <td class="technique-dish">Biryani, Haleem, Marag</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <h2 class="footer-brand">Dastarkhwan of the Deccan</h2>
+          <p class="footer-summary">
+            An editorial chronicle of Hyderabad’s street food, spice trade, and everyday culinary hospitality—researched and curated for readers, students, and travellers.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home &amp; Dish Archive</a></li>
+            <li><a href="trails.html">Walking Food Trails</a></li>
+            <li><a href="spices.html">Spices &amp; Technique Ledger</a></li>
+            <li><a href="about.html">About &amp; Partnership Credits</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Equal Joint Credit</h3>
+          <div class="footer-credits-pair">
+            <div class="footer-credit-box">
+              <span class="footer-credit-box__name">CMR School, Kundapally</span>
+              <span class="footer-credit-box__role">Equal Co-Creator</span>
+            </div>
+            <div class="footer-credit-box">
+              <span class="footer-credit-box__name">Oro</span>
+              <span class="footer-credit-box__role">Equal Co-Creator</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Equally credited to CMR School, Kundapally and Oro.</span>
+        <span>Powered by <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Oroindia.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dish Detail Modal -->
+  <div class="modal-backdrop" id="dishModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="dishModalTitle" aria-hidden="true">
+    <div class="dish-modal" id="dishModalContent">
+      <button type="button" class="modal-close" id="dishModalClose" aria-label="Close dish details">&times;</button>
+      <div class="dish-modal__grid" id="dishModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Saved List Drawer -->
+  <div class="drawer-backdrop" id="savedBackdrop" aria-hidden="true"></div>
+  <aside class="saved-drawer" id="savedDrawer" aria-label="Saved tasting list" aria-hidden="true">
+    <div class="saved-drawer__head">
+      <h2>My Tasting List</h2>
+      <button type="button" class="modal-close" style="position: static;" id="savedClose" aria-label="Close saved tasting list">&times;</button>
+    </div>
+    <div class="saved-drawer__body" id="savedListBody"></div>
+    <div class="saved-drawer__foot">
+      <button type="button" class="btn btn--ghost btn--small" id="savedClear">Clear List</button>
+      <a class="btn btn--primary btn--small" href="trails.html">Plan a Trail</a>
+    </div>
+  </aside>
+
+  <!-- Culinary Chatbot -->
+  <button type="button" class="chat-launcher" id="chatLauncher" aria-expanded="false" aria-controls="chatPanel">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+    <span>Ask the Food Guide</span>
+  </button>
+
+  <section class="chat-panel" id="chatPanel" aria-label="Hyderabad Food Guide Chatbot" aria-hidden="true">
+    <header class="chat-panel__header">
+      <div>
+        <h2 class="chat-panel__title">The Bawarchi Guide</h2>
+        <p class="chat-panel__sub">Dish recommendations &amp; history answers</p>
+      </div>
+      <button type="button" class="chat-panel__close" id="chatClose" aria-label="Close food guide chat">&times;</button>
+    </header>
+    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+    <div class="chat-quick-prompts" aria-label="Suggested questions">
+      <button type="button" class="chat-quick-btn" data-chat-prompt="What is dagad phool stone flower?">Dagad phool</button>
+      <button type="button" class="chat-quick-btn" data-chat-prompt="Explain dum cooking simply">Dum cooking</button>
+      <button type="button" class="chat-quick-btn" data-chat-prompt="Why is Hyderabad food not always super spicy?">Spice level</button>
+      <button type="button" class="chat-quick-btn" data-chat-prompt="Recommend a sweet dish to finish my meal">Sweets</button>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <label class="sr-only" for="chatInput">Ask a question about Hyderabad spices or dishes</label>
+      <input id="chatInput" type="text" placeholder="Ask about a spice, method, or dish..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
